@@ -1,0 +1,15 @@
+module datastar-hello
+
+go 1.24
+
+require (
+	github.com/gomarkdown/markdown v0.0.0-20261130145839-248d44e01036
+	github.com/starfederation/datastar-go v1.2.2
+)
+
+require (
+	github.com/CAFxX/httpcompression v0.0.9 // indirect
+	github.com/andybalholm/brotli v1.2.0 // indirect
+	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/valyala/bytebufferpool v1.0.0 // indirect
+)
